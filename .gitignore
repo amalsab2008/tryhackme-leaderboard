@@ -1,0 +1,20 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Python Caches
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Database / Local JSON Data (Optional: ignore if you want a clean database, or keep to seed initial data)
+# data/
+
+# IDEs & System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

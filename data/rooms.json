@@ -1,0 +1,138 @@
+[
+    {
+        "code": "hello",
+        "title": "TryHackMe Intro: Hello",
+        "difficulty": "easy",
+        "points": 10,
+        "category": "Intro",
+        "added_at": "2026-05-26T20:25:00.000Z"
+    },
+    {
+        "code": "openvpn",
+        "title": "TryHackMe Intro: OpenVPN",
+        "difficulty": "easy",
+        "points": 10,
+        "category": "Intro",
+        "added_at": "2026-05-26T20:25:00.000Z"
+    },
+    {
+        "code": "offensivesecurityintrokk",
+        "title": "Intro to Offensive Security",
+        "difficulty": "easy",
+        "points": 10,
+        "category": "Offensive",
+        "added_at": "2026-05-26T20:25:00.000Z"
+    },
+    {
+        "code": "securityprinciples",
+        "title": "Principles of Security",
+        "difficulty": "easy",
+        "points": 10,
+        "category": "Defensive",
+        "added_at": "2026-05-26T20:25:00.000Z"
+    },
+    {
+        "code": "googledorking",
+        "title": "Google Dorking",
+        "difficulty": "medium",
+        "points": 20,
+        "category": "Recon",
+        "added_at": "2026-05-26T20:25:00.000Z"
+    },
+    {
+        "code": "shodan",
+        "title": "Shodan.io",
+        "difficulty": "medium",
+        "points": 20,
+        "category": "Recon",
+        "added_at": "2026-05-26T20:25:00.000Z"
+    },
+    {
+        "code": "introwebapplicationsecurity",
+        "title": "Web Application Security",
+        "difficulty": "medium",
+        "points": 20,
+        "category": "Web",
+        "added_at": "2026-05-26T20:25:00.000Z"
+    },
+    {
+        "code": "furthernmap",
+        "title": "Nmap (Further Nmap)",
+        "difficulty": "hard",
+        "points": 50,
+        "category": "Network",
+        "added_at": "2026-05-26T20:25:00.000Z"
+    },
+    {
+        "code": "introdigitalforensics",
+        "title": "Intro to Digital Forensics",
+        "difficulty": "hard",
+        "points": 50,
+        "category": "Forensics",
+        "added_at": "2026-05-26T20:25:00.000Z"
+    },
+    {
+        "code": "iotintro",
+        "title": "IoT Pentesting",
+        "difficulty": "hard",
+        "points": 50,
+        "category": "Hardware",
+        "added_at": "2026-05-26T20:25:00.000Z"
+    },
+    {
+        "code": "rpnessusredux",
+        "title": "Nessus",
+        "difficulty": "hard",
+        "points": 50,
+        "category": "Vulnerability",
+        "added_at": "2026-05-26T20:25:00.000Z"
+    },
+    {
+        "code": "sqlmap",
+        "title": "Sqlmap",
+        "difficulty": "hard",
+        "points": 50,
+        "category": "Database",
+        "added_at": "2026-05-26T20:25:00.000Z"
+    },
+    {
+        "code": "threatinteltools",
+        "title": "Threat Intelligence Tools",
+        "difficulty": "hard",
+        "points": 50,
+        "category": "Threat Intel",
+        "added_at": "2026-05-26T20:25:00.000Z"
+    },
+    {
+        "code": "malmalintroductory",
+        "title": "Malware Intro",
+        "difficulty": "hard",
+        "points": 50,
+        "category": "Malware",
+        "added_at": "2026-05-26T20:25:00.000Z"
+    },
+    {
+        "code": "metasploitintro",
+        "title": "Intro to Metasploit",
+        "difficulty": "hard",
+        "points": 50,
+        "category": "Exploits",
+        "added_at": "2026-05-26T20:25:00.000Z"
+    },
+    {
+        "code": "hydra",
+        "title": "Hydra",
+        "difficulty": "hard",
+        "points": 50,
+        "category": "Brute Force",
+        "added_at": "2026-05-26T20:25:00.000Z"
+    },
+    {
+        "code": "androidhacking101",
+        "title": "Android Hacking",
+        "difficulty": "hard",
+        "points": 50,
+        "category": "Mobile",
+        "added_at": "2026-05-26T20:25:00.000Z"
+    }
+]

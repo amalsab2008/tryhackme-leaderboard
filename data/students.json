@@ -1,0 +1,111 @@
+[
+    {
+        "name": "Amal S",
+        "username": "amalsab2008",
+        "added_at": "2026-05-26T20:27:18.777242",
+        "status": "active",
+        "avatar": "https://tryhackme-images.s3.amazonaws.com/user-avatars/ab7f184286dec93fb37b09da7c0c432d.png",
+        "level": 6,
+        "points": 2114,
+        "rank": "Top 25%",
+        "completedRoomsNumber": 21,
+        "streak": 0,
+        "last_sync": "2026-05-26T20:29:50.775772",
+        "completion_score": 320,
+        "completed_rooms": [
+            {
+                "code": "hello",
+                "title": "TryHackMe Intro: Hello",
+                "difficulty": "easy",
+                "points_earned": 10,
+                "date_completed": null
+            },
+            {
+                "code": "openvpn",
+                "title": "TryHackMe Intro: OpenVPN",
+                "difficulty": "easy",
+                "points_earned": 10,
+                "date_completed": null
+            },
+            {
+                "code": "offensivesecurityintrokk",
+                "title": "Intro to Offensive Security",
+                "difficulty": "easy",
+                "points_earned": 10,
+                "date_completed": null
+            },
+            {
+                "code": "googledorking",
+                "title": "Google Dorking",
+                "difficulty": "medium",
+                "points_earned": 20,
+                "date_completed": null
+            },
+            {
+                "code": "introwebapplicationsecurity",
+                "title": "Web Application Security",
+                "difficulty": "medium",
+                "points_earned": 20,
+                "date_completed": null
+            },
+            {
+                "code": "furthernmap",
+                "title": "Nmap (Further Nmap)",
+                "difficulty": "hard",
+                "points_earned": 50,
+                "date_completed": null
+            },
+            {
+                "code": "iotintro",
+                "title": "IoT Pentesting",
+                "difficulty": "hard",
+                "points_earned": 50,
+                "date_completed": null
+            },
+            {
+                "code": "rpnessusredux",
+                "title": "Nessus",
+                "difficulty": "hard",
+                "points_earned": 50,
+                "date_completed": null
+            },
+            {
+                "code": "sqlmap",
+                "title": "Sqlmap",
+                "difficulty": "hard",
+                "points_earned": 50,
+                "date_completed": null
+            },
+            {
+                "code": "threatinteltools",
+                "title": "Threat Intelligence Tools",
+                "difficulty": "hard",
+                "points_earned": 50,
+                "date_completed": null
+            }
+        ],
+        "raw_completions": [
+            "mrrobot",
+            "socroleinblueteam",
+            "offensivesecurityintro",
+            "careersincyber",
+            "introwebapplicationsecurity",
+            "axss",
+            "hello",
+            "sqlmap",
+            "linuxmodules",
+            "whatisnetworking",
+            "linuxfundamentalspart1",
+            "openvpn",
+            "howwebsiteswork",
+            "googledorking",
+            "defensivesecurityintro",
+            "jrsecanalystintrouxo",
+            "iotintro",
+            "threatinteltools",
+            "offensivesecurityintrokk",
+            "rpnessusredux",
+            "furthernmap"
+        ]
+    }
+]

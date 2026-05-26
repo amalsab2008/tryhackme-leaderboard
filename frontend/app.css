@@ -1,0 +1,177 @@
+/* ------------------ PREMIUM WEB DESIGN SYSTEM ------------------ */
+
+/* Global Scrollbar Customization */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(3, 7, 18, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(99, 102, 241, 0.4);
+}
+
+/* Scrollbar Utility for overflow panels */
+.scrollbar-custom::-webkit-scrollbar {
+    width: 4px;
+}
+.scrollbar-custom::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 10px;
+}
+.scrollbar-custom::-webkit-scrollbar-thumb:hover {
+    background: rgba(99, 102, 241, 0.3);
+}
+
+/* Glassmorphism Design Tokens */
+.glass-card {
+    background: rgba(17, 24, 39, 0.45);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 1.25rem;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), 
+                border-color 0.3s ease, 
+                box-shadow 0.3s ease;
+}
+
+.glass-card:hover {
+    border-color: rgba(99, 102, 241, 0.2);
+    box-shadow: 0 10px 40px rgba(99, 102, 241, 0.03), 0 4px 30px rgba(0, 0, 0, 0.2);
+}
+
+.glass-table {
+    background: rgba(17, 24, 39, 0.25);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-modal {
+    background: rgba(10, 15, 30, 0.85);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Sidebar navigation buttons */
+.nav-btn.active {
+    background: rgba(99, 102, 241, 0.1);
+    border-left: 3px solid #6366f1;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.nav-btn.active i {
+    color: #6366f1;
+    filter: drop-shadow(0 0 4px rgba(99, 102, 241, 0.5));
+}
+
+/* Micro-Animations & Glow Effects */
+@keyframes pulseGlow {
+    0%, 100% {
+        box-shadow: 0 0 5px rgba(99, 102, 241, 0.2), 0 0 10px rgba(99, 102, 241, 0.1);
+    }
+    50% {
+        box-shadow: 0 0 15px rgba(99, 102, 241, 0.5), 0 0 25px rgba(99, 102, 241, 0.2);
+    }
+}
+
+.glow-active {
+    animation: pulseGlow 2s infinite ease-in-out;
+}
+
+/* Cyberpunk status dots */
+.status-dot-active {
+    box-shadow: 0 0 8px #14b8a6, 0 0 15px rgba(20, 184, 166, 0.4);
+}
+
+.status-dot-syncing {
+    box-shadow: 0 0 8px #a855f7, 0 0 15px rgba(168, 85, 247, 0.4);
+}
+
+/* Custom Trophy Badges for Leaderboard Ranks */
+.badge-gold {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    box-shadow: 0 2px 10px rgba(245, 158, 11, 0.3);
+}
+
+.badge-silver {
+    background: linear-gradient(135deg, #94a3b8 0%, #64748b 100%);
+    box-shadow: 0 2px 10px rgba(148, 163, 184, 0.3);
+}
+
+.badge-bronze {
+    background: linear-gradient(135deg, #b45309 0%, #78350f 100%);
+    box-shadow: 0 2px 10px rgba(180, 83, 9 0.3);
+}
+
+/* Table rows styling */
+tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.02);
+}
+
+/* Forms input highlight */
+input:focus, select:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.25), 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Custom difficulty badges */
+.diff-badge-easy {
+    background: rgba(20, 184, 166, 0.08);
+    border: 1px solid rgba(20, 184, 166, 0.18);
+    color: #14b8a6;
+}
+
+.diff-badge-medium {
+    background: rgba(249, 115, 22, 0.08);
+    border: 1px solid rgba(249, 115, 22, 0.18);
+    color: #f97316;
+}
+
+.diff-badge-hard {
+    background: rgba(239, 68, 68, 0.08);
+    border: 1px solid rgba(239, 68, 68, 0.18);
+    color: #ef4444;
+}
+
+/* Page transitions styling */
+.tab-view {
+    animation: fadeIn 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Administrative login modal shake animation */
+@keyframes shake {
+    0%, 100% { transform: scale(1) translateX(0); }
+    20%, 60% { transform: scale(0.98) translateX(-6px); }
+    40%, 80% { transform: scale(0.98) translateX(6px); }
+}
+
+.animate-shake {
+    animation: shake 0.4s ease-in-out;
+}
+
